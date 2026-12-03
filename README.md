@@ -147,7 +147,6 @@ An intelligent web platform (proof of concept) running **locally hosted LLMs**.
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Yasmine-Benmanaa&show_icons=true&theme=tokyonight&hide_border=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasmine-Benmanaa&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
 
 </div>
 
