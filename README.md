@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=620&lines=Data+%26+Business+Intelligence;LLM+%26+RAG+with+Ollama;FastAPI+%7C+Angular+%7C+Power+BI;Looking+for+a+PFE+starting+January+2027)](https://github.com/Yasmine-Benmanaa)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=620&lines=Data+%26+Business+Intelligence;Looking+for+a+PFE)](https://github.com/Yasmine-Benmanaa)
 
 </div>
 <div align="center">
