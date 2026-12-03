@@ -9,8 +9,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasmine-ben-manaa-047974293/)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasminebenmana973@gmail.com)
-[![Status](https://img.shields.io/badge/PFE-Open_to_work-00C9A7?style=for-the-badge)](#)
+[![Gmail](mailto:yasminebenmana973@gmail.com)
 
 </div>
 
