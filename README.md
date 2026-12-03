@@ -7,8 +7,10 @@
 </div>
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-LINKEDIN/](https://www.linkedin.com/in/yasmine-ben-manaa-047974293/))
-[![Gmail](https://img.shields.io/badge/Gmail-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasminebenmana973@gmail.com)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-LINKEDIN/](https://www.linkedin.com/in/yasmine-ben-manaa-047974293/))
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasminebenmana973@gmail.com)
 
 </div>
 
