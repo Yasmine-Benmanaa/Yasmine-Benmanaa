@@ -136,21 +136,33 @@ An intelligent web platform (proof of concept) running **locally hosted LLMs**.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+![SSIS](https://img.shields.io/badge/SSIS-2E7D32?style=for-the-badge)
+![SSAS](https://img.shields.io/badge/SSAS-2E7D32?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-F2C811?style=for-the-badge&logoColor=black)
+![Data Warehousing](https://img.shields.io/badge/Data_Warehousing-4169E1?style=for-the-badge)
+![ETL](https://img.shields.io/badge/ETL-FF6D70?style=for-the-badge)
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF9800?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-E91E63?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-009688?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-6E40C9?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8E24AA?style=for-the-badge)
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white)
+
+![Scrum / Agile](https://img.shields.io/badge/Scrum_/_Agile-0052CC?style=for-the-badge)
+![CRISP-DM](https://img.shields.io/badge/CRISP--DM-455A64?style=for-the-badge)
+![GIMSI](https://img.shields.io/badge/GIMSI-455A64?style=for-the-badge)
+
 </div>
 
-**Also:** SSIS · SSAS · DAX · Power Query · Data Warehousing · ETL · Machine Learning · Deep Learning · NLP · LLM · RAG · Prompt engineering · .NET · Node-RED · Scrum/Agile · CRISP-DM · GIMSI
+
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Yasmine-Benmanaa&show_icons=true&theme=tokyonight&hide_border=true" alt="stats"/>
-
-</div>
-
----
 
 <div align="center">
 
