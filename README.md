@@ -1,15 +1,14 @@
 <!-- ===================== HEADER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=220&section=header&text=Yasmine%20Ben%20Manaa&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=BI%20%26%20AI%20Engineering%20Student&descSize=18&descAlignY=58" width="100%" alt="header"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=620&lines=Data+%26+Business+Intelligence;LLM+%26+RAG+with+Ollama;FastAPI+%7C+Angular+%7C+Power+BI;Looking+for+a+PFE+starting+January+2027)](https://github.com/Yasmine-Benmanaa)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=620&lines=Data+%26+Business+Intelligence;Looking+for+a+PFE+starting+January+2027)](https://github.com/Yasmine-Benmanaa)
 
 </div>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasmine-ben-manaa-047974293/)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasminebenmana973@gmail.com)
 [![Status](https://img.shields.io/badge/PFE-Open_to_work-00C9A7?style=for-the-badge)](#)
 
